@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625755163910",
+    "project_id": "nurulchotib-9d552",
+    "storage_bucket": "nurulchotib-9d552.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625755163910:android:1d5e299f833fb7b079a287",
+        "android_client_info": {
+          "package_name": "com.nurulchootib"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANnEe7HiYSXvPYbVMZMYMqykyMtUC5e9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
